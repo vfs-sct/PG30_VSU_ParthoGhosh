@@ -1,0 +1,17 @@
+# VSU_PG30_ParthoGhosh
+
+## What is this
+I modified the Arena shooter so that now enemies would keep on spawning till we run out of the countdown clock. Also, player has
+new mechanics like sprint, wall running and bullet time which helps them fight so many enemies.
+
+## How to run this
+* Clone this Project.
+* Ensure you have Unreal Engine 5.8.x.
+* Play the game. Game controls are visible on the top right of the screen.
+
+## Controls
+* W,A,S,D - Move the player.
+* Left Shift - Sprint. If you jump or in air while sprinting near wall you will wall run.
+* Left control - Cycle weapons.
+* Left MB - Shoot
+* Right MB - Bullet time. (Watch out for the blue meter in the bottom right of screen).
