@@ -15,3 +15,9 @@ new mechanics like sprint, wall running and bullet time which helps them fight s
 * Left control - Cycle weapons.
 * Left MB - Shoot
 * Right MB - Bullet time. (Watch out for the blue meter in the bottom right of screen).
+
+## Game rules
+* It is a team deathmatch with bots in an arena.
+* Each kill results in 1 point win.
+* The match by default runs for 90 mins. Whoever (Player or bots) score high wins.
+* On match over, Player sees the final result and could reset the game.
