@@ -21,3 +21,10 @@ new mechanics like sprint, wall running and bullet time which helps them fight s
 * Each kill results in 1 point win.
 * The match by default runs for 90 mins. Whoever (Player or bots) score high wins.
 * On match over, Player sees the final result and could reset the game.
+
+## A2 Updates
+* Main Menu and Option Menu.
+* Pause Menu.
+* On Game end, player now gets option to got to main menu instead of restart.
+* Audio for bullets, slowdown, footstep and landing.
+* Activating bullet time now shows a post processing effect with bullet audio pitch slowing down.
